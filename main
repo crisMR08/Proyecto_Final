@@ -1,0 +1,19 @@
+#Agrega librerias
+from collections import Counter, defaultdict
+from gettext import install
+
+import matplotlib.pyplot as plt
+import pandas as pd
+import openpyxl
+
+
+
+
+#Se crea constante para la referencia de la base de datos
+ARCHIVO = "DB_GALLO_C.xlsx"
+
+#Se carga la bd en un dataframe
+df = pd.read_excel(ARCHIVO)
+
+df.head(5)
+print(df.head(5))
